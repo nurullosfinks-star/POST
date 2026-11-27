@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Creator</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Post<span>ify.</span></div>
+        <p>Create your own posts</p>
+    </header>
+
+    <main class="container">
+
+        <section class="form-section">
+            <div class="section-heading">
+                <span class="tag">CREATE CONTENT</span>
+                <h1>Create a new post</h1>
+                <p>Fill in the information below to create your card.</p>
+            </div>
+
+            <form id="postForm" onsubmit="event.preventDefault(); PostUser();">
+                <div class="input-group">
+                    <label for="userName">Full Name</label>
+                    <input type="text" id="userName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="userAge">Age</label>
+                        <input type="number" id="userAge" placeholder="Your age" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="userRole">Role</label>
+                        <input type="text" id="userRole" placeholder="Frontend Developer" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="userEmail">Email Address</label>
+                    <input type="email" id="userEmail" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="userCity">City</label>
+                    <input type="text" id="userCity" placeholder="Enter your city" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="userImage">Image URL</label>
+                    <input type="url" id="userImage" placeholder="https://example.com/image.jpg" required>
+                </div>
+
+                <button type="submit" class="create-btn">
+                    Create Post <span>↗</span>
+                </button>
+            </form>
+        </section>
+
+        <section class="posts-section">
+            <div class="posts-heading">
+                <div>
+                    <span class="tag">YOUR CONTENT</span>
+                    <h2>Created Posts</h2>
+                </div>
+                <span class="post-label">MY POSTS</span>
+            </div>
+
+            <div class="posts-grid" id="postsContainer">
+                <!-- Cards shu yerda chiqadi -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Postify. Create something amazing.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
